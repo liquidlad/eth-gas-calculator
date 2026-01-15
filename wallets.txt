@@ -1,0 +1,4 @@
+# Add your wallet addresses here, one per line
+# Example:
+# 0x5111987E39FeB63f113E6d961d01D4a510908a7a
+# 0x3f74ab08DE9547E412252aC05eB56c5dE8eedB04

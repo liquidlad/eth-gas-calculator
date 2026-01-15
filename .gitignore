@@ -1,0 +1,5 @@
+results.json
+csv_exports/
+__pycache__/
+*.pyc
+.env
